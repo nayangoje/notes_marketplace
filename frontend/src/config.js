@@ -1,6 +1,6 @@
 // Edit these if you redeploy the contract.
 export const CONFIG = {
-  contractAddress: "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  contractAddress: "0xadc4C5b7f07A369B842C7A71dD8119B9D3d500Cc",
   chainId: 31337,
   chainIdHex: "0x7a69",
   chainName: "Hardhat Local",
