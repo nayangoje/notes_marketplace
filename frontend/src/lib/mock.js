@@ -24,10 +24,10 @@ export function createMockApi() {
   return {
     mock: true,
     hasWallet: () => true,
-    async connect() { await sleep(400); connected = true; return { address: ME, chainId: 31337 }; },
+    async connect() { await sleep(400); connected = true; return { address: ME, chainId: 11155111 }; },
     async ensureChain() {},
     onWalletChange: () => () => {},
-    currentChainId: async () => 31337,
+    currentChainId: async () => 11155111,
     getNotes: async () => { await sleep(500); return notes.map((n) => ({ ...n })); },
     hasAccess: async (id, a) => access.has(id + ":" + lc(a)),
     pendingWithdrawals: async (a) => pending[lc(a)] ?? 0n,

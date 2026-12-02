@@ -51,7 +51,7 @@ export default function App() {
         setBalance(await api.balance(account));
       } else { setOwned({}); setPending(0n); setBalance(null); }
     } catch (e) {
-      setLoadError(`Could not reach the contract at ${CONFIG.rpcUrl}. Is the Hardhat node running and the contract deployed?`);
+      setLoadError(`Could not reach the contract at ${CONFIG.rpcUrl}. Check your connection and that the contract is deployed on Sepolia.`);
     } finally { setLoading(false); }
   }, [account]);
 

@@ -1,6 +1,8 @@
-// Edit these if you redeploy the contract.
+import { CONTRACT_ADDRESS } from "../contractInfo.js";
+
+// Contract address comes from contractInfo.js (single source of truth).
 export const CONFIG = {
-  contractAddress: "0xadc4C5b7f07A369B842C7A71dD8119B9D3d500Cc",
+  contractAddress: CONTRACT_ADDRESS,
   chainId: 11155111,
   chainIdHex: "0xaa36a7",
   chainName: "Sepolia",
