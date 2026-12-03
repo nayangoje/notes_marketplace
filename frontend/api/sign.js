@@ -12,6 +12,7 @@ export default async function handler(req, res) {
       },
       body: JSON.stringify({
         network: "public",
+        date: Math.floor(Date.now() / 1000),
         expires: 120,
         filename: "notechain-upload",
         max_file_size: 10000000,
